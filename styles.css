@@ -1,0 +1,111 @@
+body {
+    background: #0b141a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.chat-container {
+    width: 360px;
+    height: 720px;
+    background: #0b141a;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.chat-header {
+    background: #202c33;
+    color: white;
+    padding: 10px;
+}
+
+.profile {
+    width: 40px;
+    height: 40px;
+    background: #ff6b6b;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Chat Body */
+.chat-body {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+/* Date Divider */
+.date-divider {
+    text-align: center;
+    color: #8696a0;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+/* Messages */
+.msg {
+    max-width: 75%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* Left message */
+.left {
+    background: #202c33;
+    color: white;
+}
+
+/* Right message */
+.right {
+    background: #005c4b;
+    color: white;
+    margin-left: auto;
+}
+
+/* Time */
+.time {
+    display: block;
+    font-size: 11px;
+    margin-top: 4px;
+    color: #aebac1;
+}
+
+/* Tick styles */
+.tick {
+    margin-left: 5px;
+    font-size: 12px;
+}
+
+/* Delivered */
+.delivered {
+    color: gray;
+}
+
+/* Seen */
+.seen {
+    color: #53bdeb;
+}
+
+/* Footer */
+.chat-footer {
+    background: #202c33;
+    padding: 10px;
+}
+
+.chat-footer input {
+    border-radius: 20px;
+    background: #2a3942;
+    border: none;
+    color: white;
+}
